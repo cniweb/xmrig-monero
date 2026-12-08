@@ -26,9 +26,9 @@ Package link: <https://github.com/cniweb/xmrig-monero/pkgs/container/xmrig>
 
 ## Version Notes
 
-- `Dockerfile` currently uses XMRig `6.26.0`.
-- `build.sh` currently tags/pushes `6.26.0`.
-- `Dockerfile.secure` currently uses XMRig `6.26.0`.
+- `Dockerfile` currently uses XMRig `6.27.0`.
+- `build.sh` currently tags/pushes `6.27.0`.
+- `Dockerfile.secure` currently uses XMRig `6.27.0`.
 
 ## Release Automation
 

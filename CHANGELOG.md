@@ -3,7 +3,7 @@
 All notable changes to this Docker packaging project are documented here.
 Each entry tracks the upstream [XMRig](https://github.com/xmrig/xmrig) version used and any packaging changes made in this repository.
 
-## [Unreleased]
+## [6.27.0] - 2026-12-08
 
 ### Security & bug fixes
 - **BUG**: Fixed `Dockerfile.secure` silently failing to find `config.json` at runtime — xmrig resolves a relative config path against the binary's own location, and the secure variant copies the binary to `/usr/local/bin` while the config lives in `/home/xmrig`. `docker-entrypoint.sh` now injects an explicit `--config=<abs path>` unless the caller already passed `-c`/`--config`.

@@ -2,7 +2,7 @@
 FROM debian:trixie-slim
 
 # Set non-root user early
-ARG VERSION_TAG=6.26.0
+ARG VERSION_TAG=6.27.0
 ARG XMRIG_USER=xmrig
 ARG XMRIG_UID=1000
 ARG XMRIG_GID=1000
